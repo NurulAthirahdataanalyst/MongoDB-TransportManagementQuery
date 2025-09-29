@@ -1,0 +1,1000 @@
+[{
+  "_id": {
+    "$oid": "6852588375e1c57addc3968c"
+  },
+  "maintenance_id": 12,
+  "vehicle_id": 70,
+  "maintenance_date": "23/07/2025",
+  "type": "Oil Check",
+  "cost": 156
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3968d"
+  },
+  "maintenance_id": 5,
+  "vehicle_id": 73,
+  "maintenance_date": "20/04/2025",
+  "type": "Oil Check",
+  "cost": 362
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3968e"
+  },
+  "maintenance_id": 7,
+  "vehicle_id": 76,
+  "maintenance_date": "31/08/2025",
+  "type": "Battery",
+  "cost": 479
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3968f"
+  },
+  "maintenance_id": 43,
+  "vehicle_id": 15,
+  "maintenance_date": "24/07/2025",
+  "type": "Battery",
+  "cost": 148
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39690"
+  },
+  "maintenance_id": 70,
+  "vehicle_id": 24,
+  "maintenance_date": "01/08/2025",
+  "type": "Battery",
+  "cost": 365
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39691"
+  },
+  "maintenance_id": 79,
+  "vehicle_id": 12,
+  "maintenance_date": "28/10/2025",
+  "type": "Oil Check",
+  "cost": 151
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39692"
+  },
+  "maintenance_id": 78,
+  "vehicle_id": 12,
+  "maintenance_date": "07/07/2025",
+  "type": "Oil Check",
+  "cost": 322
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39693"
+  },
+  "maintenance_id": 86,
+  "vehicle_id": 49,
+  "maintenance_date": "17/09/2025",
+  "type": "Battery",
+  "cost": 126
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39694"
+  },
+  "maintenance_id": 66,
+  "vehicle_id": 21,
+  "maintenance_date": "14/11/2024",
+  "type": "Tire Rotation",
+  "cost": 182
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39695"
+  },
+  "maintenance_id": 16,
+  "vehicle_id": 73,
+  "maintenance_date": "08/10/2025",
+  "type": "Air Filter",
+  "cost": 220
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39696"
+  },
+  "maintenance_id": 98,
+  "vehicle_id": 99,
+  "maintenance_date": "18/01/2025",
+  "type": "Oil Check",
+  "cost": 106
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39697"
+  },
+  "maintenance_id": 57,
+  "vehicle_id": 24,
+  "maintenance_date": "20/08/2025",
+  "type": "Oil Check",
+  "cost": 273
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39698"
+  },
+  "maintenance_id": 45,
+  "vehicle_id": 71,
+  "maintenance_date": "17/08/2025",
+  "type": "Air Filter",
+  "cost": 218
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc39699"
+  },
+  "maintenance_id": 38,
+  "vehicle_id": 57,
+  "maintenance_date": "03/04/2025",
+  "type": "Air Filter",
+  "cost": 97
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969a"
+  },
+  "maintenance_id": 51,
+  "vehicle_id": 24,
+  "maintenance_date": "15/10/2025",
+  "type": "Brake Change",
+  "cost": 84
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969b"
+  },
+  "maintenance_id": 56,
+  "vehicle_id": 8,
+  "maintenance_date": "08/01/2025",
+  "type": "Tire Rotation",
+  "cost": 140
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969c"
+  },
+  "maintenance_id": 3,
+  "vehicle_id": 85,
+  "maintenance_date": "17/11/2024",
+  "type": "Tire Rotation",
+  "cost": 54
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969d"
+  },
+  "maintenance_id": 53,
+  "vehicle_id": 76,
+  "maintenance_date": "13/07/2025",
+  "type": "Air Filter",
+  "cost": 162
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969e"
+  },
+  "maintenance_id": 63,
+  "vehicle_id": 12,
+  "maintenance_date": "08/08/2025",
+  "type": "Brake Change",
+  "cost": 103
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc3969f"
+  },
+  "maintenance_id": 82,
+  "vehicle_id": 5,
+  "maintenance_date": "05/08/2025",
+  "type": "Tire Rotation",
+  "cost": 182
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a0"
+  },
+  "maintenance_id": 7,
+  "vehicle_id": 93,
+  "maintenance_date": "27/11/2024",
+  "type": "Air Filter",
+  "cost": 60
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a1"
+  },
+  "maintenance_id": 62,
+  "vehicle_id": 59,
+  "maintenance_date": "22/01/2025",
+  "type": "Air Filter",
+  "cost": 137
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a2"
+  },
+  "maintenance_id": 61,
+  "vehicle_id": 38,
+  "maintenance_date": "30/06/2025",
+  "type": "Oil Check",
+  "cost": 456
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a3"
+  },
+  "maintenance_id": 55,
+  "vehicle_id": 30,
+  "maintenance_date": "27/11/2024",
+  "type": "Air Filter",
+  "cost": 389
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a4"
+  },
+  "maintenance_id": 21,
+  "vehicle_id": 46,
+  "maintenance_date": "16/06/2025",
+  "type": "Oil Check",
+  "cost": 120
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a5"
+  },
+  "maintenance_id": 36,
+  "vehicle_id": 52,
+  "maintenance_date": "15/11/2024",
+  "type": "Air Filter",
+  "cost": 144
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a6"
+  },
+  "maintenance_id": 74,
+  "vehicle_id": 93,
+  "maintenance_date": "04/07/2025",
+  "type": "Oil Check",
+  "cost": 352
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a7"
+  },
+  "maintenance_id": 100,
+  "vehicle_id": 70,
+  "maintenance_date": "08/04/2025",
+  "type": "Tire Rotation",
+  "cost": 493
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a8"
+  },
+  "maintenance_id": 49,
+  "vehicle_id": 53,
+  "maintenance_date": "28/06/2025",
+  "type": "Tire Rotation",
+  "cost": 340
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396a9"
+  },
+  "maintenance_id": 61,
+  "vehicle_id": 65,
+  "maintenance_date": "09/10/2025",
+  "type": "Oil Check",
+  "cost": 424
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396aa"
+  },
+  "maintenance_id": 58,
+  "vehicle_id": 100,
+  "maintenance_date": "09/12/2024",
+  "type": "Battery",
+  "cost": 240
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ab"
+  },
+  "maintenance_id": 25,
+  "vehicle_id": 83,
+  "maintenance_date": "20/02/2025",
+  "type": "Tire Rotation",
+  "cost": 370
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ac"
+  },
+  "maintenance_id": 17,
+  "vehicle_id": 64,
+  "maintenance_date": "14/12/2024",
+  "type": "Brake Change",
+  "cost": 387
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ad"
+  },
+  "maintenance_id": 34,
+  "vehicle_id": 39,
+  "maintenance_date": "22/03/2025",
+  "type": "Brake Change",
+  "cost": 447
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ae"
+  },
+  "maintenance_id": 17,
+  "vehicle_id": 34,
+  "maintenance_date": "12/04/2025",
+  "type": "Tire Rotation",
+  "cost": 76
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396af"
+  },
+  "maintenance_id": 14,
+  "vehicle_id": 99,
+  "maintenance_date": "12/10/2025",
+  "type": "Battery",
+  "cost": 144
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b0"
+  },
+  "maintenance_id": 48,
+  "vehicle_id": 39,
+  "maintenance_date": "22/07/2025",
+  "type": "Brake Change",
+  "cost": 432
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b1"
+  },
+  "maintenance_id": 2,
+  "vehicle_id": 42,
+  "maintenance_date": "22/03/2025",
+  "type": "Tire Rotation",
+  "cost": 255
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b2"
+  },
+  "maintenance_id": 43,
+  "vehicle_id": 90,
+  "maintenance_date": "16/10/2025",
+  "type": "Battery",
+  "cost": 466
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b3"
+  },
+  "maintenance_id": 61,
+  "vehicle_id": 78,
+  "maintenance_date": "01/11/2025",
+  "type": "Oil Check",
+  "cost": 399
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b4"
+  },
+  "maintenance_id": 31,
+  "vehicle_id": 90,
+  "maintenance_date": "09/04/2025",
+  "type": "Battery",
+  "cost": 487
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b5"
+  },
+  "maintenance_id": 15,
+  "vehicle_id": 7,
+  "maintenance_date": "14/02/2025",
+  "type": "Tire Rotation",
+  "cost": 272
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b6"
+  },
+  "maintenance_id": 73,
+  "vehicle_id": 6,
+  "maintenance_date": "06/04/2025",
+  "type": "Air Filter",
+  "cost": 151
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b7"
+  },
+  "maintenance_id": 99,
+  "vehicle_id": 31,
+  "maintenance_date": "24/10/2025",
+  "type": "Battery",
+  "cost": 308
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b8"
+  },
+  "maintenance_id": 90,
+  "vehicle_id": 37,
+  "maintenance_date": "10/01/2025",
+  "type": "Brake Change",
+  "cost": 300
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396b9"
+  },
+  "maintenance_id": 38,
+  "vehicle_id": 93,
+  "maintenance_date": "12/05/2025",
+  "type": "Tire Rotation",
+  "cost": 231
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ba"
+  },
+  "maintenance_id": 65,
+  "vehicle_id": 20,
+  "maintenance_date": "06/12/2024",
+  "type": "Battery",
+  "cost": 190
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396bb"
+  },
+  "maintenance_id": 2,
+  "vehicle_id": 85,
+  "maintenance_date": "27/10/2025",
+  "type": "Battery",
+  "cost": 133
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396bc"
+  },
+  "maintenance_id": 86,
+  "vehicle_id": 78,
+  "maintenance_date": "19/09/2025",
+  "type": "Air Filter",
+  "cost": 342
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396bd"
+  },
+  "maintenance_id": 73,
+  "vehicle_id": 78,
+  "maintenance_date": "16/08/2025",
+  "type": "Oil Check",
+  "cost": 209
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396be"
+  },
+  "maintenance_id": 8,
+  "vehicle_id": 49,
+  "maintenance_date": "21/09/2025",
+  "type": "Air Filter",
+  "cost": 405
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396bf"
+  },
+  "maintenance_id": 62,
+  "vehicle_id": 99,
+  "maintenance_date": "22/04/2025",
+  "type": "Oil Check",
+  "cost": 370
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c0"
+  },
+  "maintenance_id": 14,
+  "vehicle_id": 55,
+  "maintenance_date": "21/12/2024",
+  "type": "Oil Check",
+  "cost": 303
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c1"
+  },
+  "maintenance_id": 86,
+  "vehicle_id": 13,
+  "maintenance_date": "21/11/2024",
+  "type": "Oil Check",
+  "cost": 285
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c2"
+  },
+  "maintenance_id": 80,
+  "vehicle_id": 53,
+  "maintenance_date": "07/01/2025",
+  "type": "Battery",
+  "cost": 80
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c3"
+  },
+  "maintenance_id": 30,
+  "vehicle_id": 61,
+  "maintenance_date": "04/02/2025",
+  "type": "Brake Change",
+  "cost": 377
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c4"
+  },
+  "maintenance_id": 100,
+  "vehicle_id": 88,
+  "maintenance_date": "24/03/2025",
+  "type": "Oil Check",
+  "cost": 115
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c5"
+  },
+  "maintenance_id": 9,
+  "vehicle_id": 13,
+  "maintenance_date": "19/06/2025",
+  "type": "Tire Rotation",
+  "cost": 56
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c6"
+  },
+  "maintenance_id": 23,
+  "vehicle_id": 93,
+  "maintenance_date": "27/12/2024",
+  "type": "Battery",
+  "cost": 485
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c7"
+  },
+  "maintenance_id": 7,
+  "vehicle_id": 82,
+  "maintenance_date": "11/09/2025",
+  "type": "Air Filter",
+  "cost": 130
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c8"
+  },
+  "maintenance_id": 75,
+  "vehicle_id": 66,
+  "maintenance_date": "20/08/2025",
+  "type": "Tire Rotation",
+  "cost": 414
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396c9"
+  },
+  "maintenance_id": 39,
+  "vehicle_id": 69,
+  "maintenance_date": "05/11/2025",
+  "type": "Oil Check",
+  "cost": 440
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ca"
+  },
+  "maintenance_id": 45,
+  "vehicle_id": 84,
+  "maintenance_date": "15/03/2025",
+  "type": "Tire Rotation",
+  "cost": 268
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396cb"
+  },
+  "maintenance_id": 75,
+  "vehicle_id": 81,
+  "maintenance_date": "24/10/2025",
+  "type": "Battery",
+  "cost": 332
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396cc"
+  },
+  "maintenance_id": 83,
+  "vehicle_id": 81,
+  "maintenance_date": "18/11/2024",
+  "type": "Oil Check",
+  "cost": 174
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396cd"
+  },
+  "maintenance_id": 42,
+  "vehicle_id": 36,
+  "maintenance_date": "03/05/2025",
+  "type": "Brake Change",
+  "cost": 298
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ce"
+  },
+  "maintenance_id": 88,
+  "vehicle_id": 28,
+  "maintenance_date": "02/02/2025",
+  "type": "Brake Change",
+  "cost": 210
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396cf"
+  },
+  "maintenance_id": 67,
+  "vehicle_id": 99,
+  "maintenance_date": "23/03/2025",
+  "type": "Battery",
+  "cost": 179
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d0"
+  },
+  "maintenance_id": 17,
+  "vehicle_id": 98,
+  "maintenance_date": "04/12/2024",
+  "type": "Tire Rotation",
+  "cost": 326
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d1"
+  },
+  "maintenance_id": 52,
+  "vehicle_id": 48,
+  "maintenance_date": "24/08/2025",
+  "type": "Tire Rotation",
+  "cost": 430
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d2"
+  },
+  "maintenance_id": 61,
+  "vehicle_id": 92,
+  "maintenance_date": "29/11/2024",
+  "type": "Air Filter",
+  "cost": 454
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d3"
+  },
+  "maintenance_id": 7,
+  "vehicle_id": 48,
+  "maintenance_date": "11/11/2024",
+  "type": "Brake Change",
+  "cost": 83
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d4"
+  },
+  "maintenance_id": 6,
+  "vehicle_id": 82,
+  "maintenance_date": "09/02/2025",
+  "type": "Brake Change",
+  "cost": 482
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d5"
+  },
+  "maintenance_id": 47,
+  "vehicle_id": 95,
+  "maintenance_date": "06/09/2025",
+  "type": "Battery",
+  "cost": 346
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d6"
+  },
+  "maintenance_id": 9,
+  "vehicle_id": 60,
+  "maintenance_date": "21/06/2025",
+  "type": "Oil Check",
+  "cost": 111
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d7"
+  },
+  "maintenance_id": 97,
+  "vehicle_id": 81,
+  "maintenance_date": "23/04/2025",
+  "type": "Air Filter",
+  "cost": 468
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d8"
+  },
+  "maintenance_id": 85,
+  "vehicle_id": 77,
+  "maintenance_date": "16/12/2024",
+  "type": "Battery",
+  "cost": 301
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396d9"
+  },
+  "maintenance_id": 17,
+  "vehicle_id": 3,
+  "maintenance_date": "03/11/2025",
+  "type": "Oil Check",
+  "cost": 248
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396da"
+  },
+  "maintenance_id": 45,
+  "vehicle_id": 21,
+  "maintenance_date": "02/03/2025",
+  "type": "Oil Check",
+  "cost": 352
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396db"
+  },
+  "maintenance_id": 39,
+  "vehicle_id": 57,
+  "maintenance_date": "23/12/2024",
+  "type": "Oil Check",
+  "cost": 425
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396dc"
+  },
+  "maintenance_id": 3,
+  "vehicle_id": 68,
+  "maintenance_date": "10/03/2025",
+  "type": "Tire Rotation",
+  "cost": 74
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396dd"
+  },
+  "maintenance_id": 60,
+  "vehicle_id": 42,
+  "maintenance_date": "06/05/2025",
+  "type": "Tire Rotation",
+  "cost": 266
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396de"
+  },
+  "maintenance_id": 97,
+  "vehicle_id": 29,
+  "maintenance_date": "18/07/2025",
+  "type": "Battery",
+  "cost": 496
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396df"
+  },
+  "maintenance_id": 15,
+  "vehicle_id": 27,
+  "maintenance_date": "24/07/2025",
+  "type": "Oil Check",
+  "cost": 497
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e0"
+  },
+  "maintenance_id": 91,
+  "vehicle_id": 70,
+  "maintenance_date": "22/01/2025",
+  "type": "Tire Rotation",
+  "cost": 103
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e1"
+  },
+  "maintenance_id": 41,
+  "vehicle_id": 93,
+  "maintenance_date": "27/04/2025",
+  "type": "Air Filter",
+  "cost": 284
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e2"
+  },
+  "maintenance_id": 62,
+  "vehicle_id": 50,
+  "maintenance_date": "22/03/2025",
+  "type": "Tire Rotation",
+  "cost": 457
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e3"
+  },
+  "maintenance_id": 83,
+  "vehicle_id": 54,
+  "maintenance_date": "29/10/2025",
+  "type": "Air Filter",
+  "cost": 217
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e4"
+  },
+  "maintenance_id": 19,
+  "vehicle_id": 35,
+  "maintenance_date": "28/11/2024",
+  "type": "Tire Rotation",
+  "cost": 252
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e5"
+  },
+  "maintenance_id": 49,
+  "vehicle_id": 30,
+  "maintenance_date": "25/08/2025",
+  "type": "Tire Rotation",
+  "cost": 292
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e6"
+  },
+  "maintenance_id": 97,
+  "vehicle_id": 13,
+  "maintenance_date": "01/10/2025",
+  "type": "Battery",
+  "cost": 182
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e7"
+  },
+  "maintenance_id": 20,
+  "vehicle_id": 4,
+  "maintenance_date": "27/11/2024",
+  "type": "Battery",
+  "cost": 145
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e8"
+  },
+  "maintenance_id": 62,
+  "vehicle_id": 72,
+  "maintenance_date": "28/02/2025",
+  "type": "Air Filter",
+  "cost": 360
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396e9"
+  },
+  "maintenance_id": 80,
+  "vehicle_id": 44,
+  "maintenance_date": "21/03/2025",
+  "type": "Air Filter",
+  "cost": 61
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ea"
+  },
+  "maintenance_id": 16,
+  "vehicle_id": 22,
+  "maintenance_date": "04/12/2024",
+  "type": "Tire Rotation",
+  "cost": 295
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396eb"
+  },
+  "maintenance_id": 4,
+  "vehicle_id": 31,
+  "maintenance_date": "30/04/2025",
+  "type": "Brake Change",
+  "cost": 218
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ec"
+  },
+  "maintenance_id": 74,
+  "vehicle_id": 62,
+  "maintenance_date": "30/05/2025",
+  "type": "Battery",
+  "cost": 89
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ed"
+  },
+  "maintenance_id": 32,
+  "vehicle_id": 6,
+  "maintenance_date": "13/11/2024",
+  "type": "Brake Change",
+  "cost": 350
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ee"
+  },
+  "maintenance_id": 95,
+  "vehicle_id": 65,
+  "maintenance_date": "12/09/2025",
+  "type": "Air Filter",
+  "cost": 456
+},
+{
+  "_id": {
+    "$oid": "6852588375e1c57addc396ef"
+  },
+  "maintenance_id": 5,
+  "vehicle_id": 28,
+  "maintenance_date": "26/02/2025",
+  "type": "Air Filter",
+  "cost": 337
+}]

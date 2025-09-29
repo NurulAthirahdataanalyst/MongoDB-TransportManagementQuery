@@ -1,0 +1,1200 @@
+[{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f4"
+  },
+  "trip_id": 1,
+  "vehicle_id": 52,
+  "driver_id": 52,
+  "route_id": 9,
+  "departure_time": "16:09",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f5"
+  },
+  "trip_id": 2,
+  "vehicle_id": 32,
+  "driver_id": 10,
+  "route_id": 97,
+  "departure_time": "17:45",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f6"
+  },
+  "trip_id": 3,
+  "vehicle_id": 40,
+  "driver_id": 33,
+  "route_id": 10,
+  "departure_time": "18:10",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f7"
+  },
+  "trip_id": 4,
+  "vehicle_id": 95,
+  "driver_id": 15,
+  "route_id": 14,
+  "departure_time": "17:54",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f8"
+  },
+  "trip_id": 5,
+  "vehicle_id": 67,
+  "driver_id": 86,
+  "route_id": 44,
+  "departure_time": "17:56",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394f9"
+  },
+  "trip_id": 6,
+  "vehicle_id": 2,
+  "driver_id": 45,
+  "route_id": 55,
+  "departure_time": "14:51",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394fa"
+  },
+  "trip_id": 7,
+  "vehicle_id": 36,
+  "driver_id": 8,
+  "route_id": 46,
+  "departure_time": "18:22",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394fb"
+  },
+  "trip_id": 8,
+  "vehicle_id": 33,
+  "driver_id": 48,
+  "route_id": 96,
+  "departure_time": "03:33",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394fc"
+  },
+  "trip_id": 9,
+  "vehicle_id": 34,
+  "driver_id": 57,
+  "route_id": 35,
+  "departure_time": "05:55",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394fd"
+  },
+  "trip_id": 10,
+  "vehicle_id": 35,
+  "driver_id": 11,
+  "route_id": 16,
+  "departure_time": "08:13",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394fe"
+  },
+  "trip_id": 11,
+  "vehicle_id": 30,
+  "driver_id": 6,
+  "route_id": 13,
+  "departure_time": "05:39",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc394ff"
+  },
+  "trip_id": 12,
+  "vehicle_id": 69,
+  "driver_id": 60,
+  "route_id": 10,
+  "departure_time": "08:41",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39500"
+  },
+  "trip_id": 13,
+  "vehicle_id": 40,
+  "driver_id": 9,
+  "route_id": 99,
+  "departure_time": "12:07",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39501"
+  },
+  "trip_id": 14,
+  "vehicle_id": 12,
+  "driver_id": 17,
+  "route_id": 90,
+  "departure_time": "05:19",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39502"
+  },
+  "trip_id": 15,
+  "vehicle_id": 20,
+  "driver_id": 39,
+  "route_id": 23,
+  "departure_time": "13:09",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39503"
+  },
+  "trip_id": 16,
+  "vehicle_id": 37,
+  "driver_id": 44,
+  "route_id": 13,
+  "departure_time": "02:32",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39504"
+  },
+  "trip_id": 17,
+  "vehicle_id": 62,
+  "driver_id": 14,
+  "route_id": 50,
+  "departure_time": "00:44",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39505"
+  },
+  "trip_id": 18,
+  "vehicle_id": 21,
+  "driver_id": 22,
+  "route_id": 38,
+  "departure_time": "23:04",
+  "arrival_time": "06:28",
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39506"
+  },
+  "trip_id": 19,
+  "vehicle_id": 73,
+  "driver_id": 80,
+  "route_id": 57,
+  "departure_time": "10:54",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39507"
+  },
+  "trip_id": 20,
+  "vehicle_id": 52,
+  "driver_id": 20,
+  "route_id": 11,
+  "departure_time": "15:18",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39508"
+  },
+  "trip_id": 21,
+  "vehicle_id": 70,
+  "driver_id": 98,
+  "route_id": 89,
+  "departure_time": "00:24",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39509"
+  },
+  "trip_id": 22,
+  "vehicle_id": 48,
+  "driver_id": 27,
+  "route_id": 64,
+  "departure_time": "23:15",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950a"
+  },
+  "trip_id": 23,
+  "vehicle_id": 57,
+  "driver_id": 8,
+  "route_id": 2,
+  "departure_time": "06:14",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950b"
+  },
+  "trip_id": 24,
+  "vehicle_id": 92,
+  "driver_id": 24,
+  "route_id": 21,
+  "departure_time": "08:00",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950c"
+  },
+  "trip_id": 25,
+  "vehicle_id": 74,
+  "driver_id": 10,
+  "route_id": 100,
+  "departure_time": "22:32",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950d"
+  },
+  "trip_id": 26,
+  "vehicle_id": 85,
+  "driver_id": 21,
+  "route_id": 49,
+  "departure_time": "01:40",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950e"
+  },
+  "trip_id": 27,
+  "vehicle_id": 46,
+  "driver_id": 31,
+  "route_id": 88,
+  "departure_time": "10:22",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3950f"
+  },
+  "trip_id": 28,
+  "vehicle_id": 33,
+  "driver_id": 98,
+  "route_id": 44,
+  "departure_time": "21:09",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39510"
+  },
+  "trip_id": 29,
+  "vehicle_id": 37,
+  "driver_id": 40,
+  "route_id": 44,
+  "departure_time": "04:15",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39511"
+  },
+  "trip_id": 30,
+  "vehicle_id": 71,
+  "driver_id": 77,
+  "route_id": 45,
+  "departure_time": "03:49",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39512"
+  },
+  "trip_id": 31,
+  "vehicle_id": 40,
+  "driver_id": 8,
+  "route_id": 78,
+  "departure_time": "06:34",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39513"
+  },
+  "trip_id": 32,
+  "vehicle_id": 21,
+  "driver_id": 50,
+  "route_id": 43,
+  "departure_time": "12:12",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39514"
+  },
+  "trip_id": 33,
+  "vehicle_id": 89,
+  "driver_id": 17,
+  "route_id": 34,
+  "departure_time": "13:09",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39515"
+  },
+  "trip_id": 34,
+  "vehicle_id": 45,
+  "driver_id": 44,
+  "route_id": 7,
+  "departure_time": "12:55",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39516"
+  },
+  "trip_id": 35,
+  "vehicle_id": 51,
+  "driver_id": 9,
+  "route_id": 89,
+  "departure_time": "05:01",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39517"
+  },
+  "trip_id": 36,
+  "vehicle_id": 95,
+  "driver_id": 64,
+  "route_id": 74,
+  "departure_time": "03:06",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39518"
+  },
+  "trip_id": 37,
+  "vehicle_id": 12,
+  "driver_id": 26,
+  "route_id": 5,
+  "departure_time": "10:10",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39519"
+  },
+  "trip_id": 38,
+  "vehicle_id": 68,
+  "driver_id": 39,
+  "route_id": 20,
+  "departure_time": "14:35",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951a"
+  },
+  "trip_id": 39,
+  "vehicle_id": 56,
+  "driver_id": 78,
+  "route_id": 71,
+  "departure_time": "05:45",
+  "arrival_time": "13:16",
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951b"
+  },
+  "trip_id": 40,
+  "vehicle_id": 36,
+  "driver_id": 7,
+  "route_id": 93,
+  "departure_time": "02:38",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951c"
+  },
+  "trip_id": 41,
+  "vehicle_id": 19,
+  "driver_id": 27,
+  "route_id": 98,
+  "departure_time": "12:28",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951d"
+  },
+  "trip_id": 42,
+  "vehicle_id": 25,
+  "driver_id": 42,
+  "route_id": 73,
+  "departure_time": "11:16",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951e"
+  },
+  "trip_id": 43,
+  "vehicle_id": 37,
+  "driver_id": 51,
+  "route_id": 25,
+  "departure_time": "09:09",
+  "arrival_time": "16:32",
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3951f"
+  },
+  "trip_id": 44,
+  "vehicle_id": 74,
+  "driver_id": 64,
+  "route_id": 5,
+  "departure_time": "19:47",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39520"
+  },
+  "trip_id": 45,
+  "vehicle_id": 88,
+  "driver_id": 31,
+  "route_id": 31,
+  "departure_time": "12:50",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39521"
+  },
+  "trip_id": 46,
+  "vehicle_id": 92,
+  "driver_id": 22,
+  "route_id": 45,
+  "departure_time": "09:21",
+  "arrival_time": "09:11",
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39522"
+  },
+  "trip_id": 47,
+  "vehicle_id": 39,
+  "driver_id": 67,
+  "route_id": 98,
+  "departure_time": "13:28",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39523"
+  },
+  "trip_id": 48,
+  "vehicle_id": 89,
+  "driver_id": 89,
+  "route_id": 73,
+  "departure_time": "19:54",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39524"
+  },
+  "trip_id": 49,
+  "vehicle_id": 4,
+  "driver_id": 61,
+  "route_id": 56,
+  "departure_time": "02:44",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39525"
+  },
+  "trip_id": 50,
+  "vehicle_id": 37,
+  "driver_id": 65,
+  "route_id": 65,
+  "departure_time": "15:30",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39526"
+  },
+  "trip_id": 51,
+  "vehicle_id": 16,
+  "driver_id": 85,
+  "route_id": 3,
+  "departure_time": "10:47",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39527"
+  },
+  "trip_id": 52,
+  "vehicle_id": 18,
+  "driver_id": 99,
+  "route_id": 6,
+  "departure_time": "23:03",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39528"
+  },
+  "trip_id": 53,
+  "vehicle_id": 39,
+  "driver_id": 48,
+  "route_id": 74,
+  "departure_time": "11:12",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39529"
+  },
+  "trip_id": 54,
+  "vehicle_id": 32,
+  "driver_id": 80,
+  "route_id": 43,
+  "departure_time": "00:02",
+  "arrival_time": "00:54",
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952a"
+  },
+  "trip_id": 55,
+  "vehicle_id": 91,
+  "driver_id": 84,
+  "route_id": 67,
+  "departure_time": "06:15",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952b"
+  },
+  "trip_id": 56,
+  "vehicle_id": 24,
+  "driver_id": 43,
+  "route_id": 96,
+  "departure_time": "13:11",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952c"
+  },
+  "trip_id": 57,
+  "vehicle_id": 72,
+  "driver_id": 65,
+  "route_id": 65,
+  "departure_time": "02:11",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952d"
+  },
+  "trip_id": 58,
+  "vehicle_id": 15,
+  "driver_id": 20,
+  "route_id": 86,
+  "departure_time": "14:58",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952e"
+  },
+  "trip_id": 59,
+  "vehicle_id": 40,
+  "driver_id": 37,
+  "route_id": 5,
+  "departure_time": "05:42",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3952f"
+  },
+  "trip_id": 60,
+  "vehicle_id": 91,
+  "driver_id": 14,
+  "route_id": 14,
+  "departure_time": "17:56",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39530"
+  },
+  "trip_id": 61,
+  "vehicle_id": 38,
+  "driver_id": 65,
+  "route_id": 56,
+  "departure_time": "02:31",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39531"
+  },
+  "trip_id": 62,
+  "vehicle_id": 99,
+  "driver_id": 22,
+  "route_id": 52,
+  "departure_time": "03:41",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39532"
+  },
+  "trip_id": 63,
+  "vehicle_id": 81,
+  "driver_id": 31,
+  "route_id": 8,
+  "departure_time": "11:37",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39533"
+  },
+  "trip_id": 64,
+  "vehicle_id": 7,
+  "driver_id": 29,
+  "route_id": 99,
+  "departure_time": "04:33",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39534"
+  },
+  "trip_id": 65,
+  "vehicle_id": 85,
+  "driver_id": 78,
+  "route_id": 55,
+  "departure_time": "22:32",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39535"
+  },
+  "trip_id": 66,
+  "vehicle_id": 33,
+  "driver_id": 60,
+  "route_id": 69,
+  "departure_time": "21:22",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39536"
+  },
+  "trip_id": 67,
+  "vehicle_id": 63,
+  "driver_id": 31,
+  "route_id": 6,
+  "departure_time": "10:00",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39537"
+  },
+  "trip_id": 68,
+  "vehicle_id": 25,
+  "driver_id": 35,
+  "route_id": 11,
+  "departure_time": "13:29",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39538"
+  },
+  "trip_id": 69,
+  "vehicle_id": 20,
+  "driver_id": 95,
+  "route_id": 95,
+  "departure_time": "20:33",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39539"
+  },
+  "trip_id": 70,
+  "vehicle_id": 31,
+  "driver_id": 60,
+  "route_id": 71,
+  "departure_time": "02:18",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953a"
+  },
+  "trip_id": 71,
+  "vehicle_id": 41,
+  "driver_id": 32,
+  "route_id": 6,
+  "departure_time": "01:05",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953b"
+  },
+  "trip_id": 72,
+  "vehicle_id": 43,
+  "driver_id": 93,
+  "route_id": 9,
+  "departure_time": "10:00",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953c"
+  },
+  "trip_id": 73,
+  "vehicle_id": 89,
+  "driver_id": 52,
+  "route_id": 79,
+  "departure_time": "21:01",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953d"
+  },
+  "trip_id": 74,
+  "vehicle_id": 48,
+  "driver_id": 37,
+  "route_id": 4,
+  "departure_time": "08:43",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953e"
+  },
+  "trip_id": 75,
+  "vehicle_id": 63,
+  "driver_id": 48,
+  "route_id": 73,
+  "departure_time": "19:57",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3953f"
+  },
+  "trip_id": 76,
+  "vehicle_id": 87,
+  "driver_id": 48,
+  "route_id": 59,
+  "departure_time": "18:26",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39540"
+  },
+  "trip_id": 77,
+  "vehicle_id": 59,
+  "driver_id": 34,
+  "route_id": 1,
+  "departure_time": "09:29",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39541"
+  },
+  "trip_id": 78,
+  "vehicle_id": 6,
+  "driver_id": 40,
+  "route_id": 100,
+  "departure_time": "06:41",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39542"
+  },
+  "trip_id": 79,
+  "vehicle_id": 28,
+  "driver_id": 78,
+  "route_id": 100,
+  "departure_time": "17:01",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39543"
+  },
+  "trip_id": 80,
+  "vehicle_id": 70,
+  "driver_id": 46,
+  "route_id": 27,
+  "departure_time": "23:57",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39544"
+  },
+  "trip_id": 81,
+  "vehicle_id": 43,
+  "driver_id": 66,
+  "route_id": 69,
+  "departure_time": "19:21",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39545"
+  },
+  "trip_id": 82,
+  "vehicle_id": 14,
+  "driver_id": 52,
+  "route_id": 40,
+  "departure_time": "02:34",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39546"
+  },
+  "trip_id": 83,
+  "vehicle_id": 57,
+  "driver_id": 37,
+  "route_id": 86,
+  "departure_time": "17:52",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39547"
+  },
+  "trip_id": 84,
+  "vehicle_id": 31,
+  "driver_id": 56,
+  "route_id": 24,
+  "departure_time": "12:46",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39548"
+  },
+  "trip_id": 85,
+  "vehicle_id": 91,
+  "driver_id": 26,
+  "route_id": 91,
+  "departure_time": "14:20",
+  "arrival_time": "09:36",
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39549"
+  },
+  "trip_id": 86,
+  "vehicle_id": 49,
+  "driver_id": 10,
+  "route_id": 22,
+  "departure_time": "22:09",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954a"
+  },
+  "trip_id": 87,
+  "vehicle_id": 58,
+  "driver_id": 3,
+  "route_id": 20,
+  "departure_time": "18:43",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954b"
+  },
+  "trip_id": 88,
+  "vehicle_id": 43,
+  "driver_id": 27,
+  "route_id": 15,
+  "departure_time": "17:06",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954c"
+  },
+  "trip_id": 89,
+  "vehicle_id": 88,
+  "driver_id": 79,
+  "route_id": 64,
+  "departure_time": "02:50",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954d"
+  },
+  "trip_id": 90,
+  "vehicle_id": 39,
+  "driver_id": 59,
+  "route_id": 28,
+  "departure_time": "02:46",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954e"
+  },
+  "trip_id": 91,
+  "vehicle_id": 32,
+  "driver_id": 54,
+  "route_id": 98,
+  "departure_time": "20:46",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc3954f"
+  },
+  "trip_id": 92,
+  "vehicle_id": 3,
+  "driver_id": 9,
+  "route_id": 14,
+  "departure_time": "03:39",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39550"
+  },
+  "trip_id": 93,
+  "vehicle_id": 62,
+  "driver_id": 59,
+  "route_id": 47,
+  "departure_time": "08:50",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39551"
+  },
+  "trip_id": 94,
+  "vehicle_id": 56,
+  "driver_id": 92,
+  "route_id": 61,
+  "departure_time": "12:40",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39552"
+  },
+  "trip_id": 95,
+  "vehicle_id": 80,
+  "driver_id": 4,
+  "route_id": 81,
+  "departure_time": "07:22",
+  "arrival_time": null,
+  "status": "Completed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39553"
+  },
+  "trip_id": 96,
+  "vehicle_id": 74,
+  "driver_id": 90,
+  "route_id": 58,
+  "departure_time": "22:37",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39554"
+  },
+  "trip_id": 97,
+  "vehicle_id": 25,
+  "driver_id": 14,
+  "route_id": 17,
+  "departure_time": "06:10",
+  "arrival_time": null,
+  "status": "Cancelled"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39555"
+  },
+  "trip_id": 98,
+  "vehicle_id": 88,
+  "driver_id": 71,
+  "route_id": 90,
+  "departure_time": "12:05",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39556"
+  },
+  "trip_id": 99,
+  "vehicle_id": 89,
+  "driver_id": 22,
+  "route_id": 84,
+  "departure_time": "02:12",
+  "arrival_time": null,
+  "status": "Delayed"
+},
+{
+  "_id": {
+    "$oid": "6852576b75e1c57addc39557"
+  },
+  "trip_id": 100,
+  "vehicle_id": 86,
+  "driver_id": 6,
+  "route_id": 66,
+  "departure_time": "21:18",
+  "arrival_time": null,
+  "status": "Delayed"
+}]
