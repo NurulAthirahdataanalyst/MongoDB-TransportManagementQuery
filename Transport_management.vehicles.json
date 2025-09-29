@@ -1,0 +1,15 @@
+[{
+  "totalCapacity": 349,
+  "vehicleCount": 11,
+  "vehicleType": "Minibus"
+},
+{
+  "totalCapacity": 333,
+  "vehicleCount": 11,
+  "vehicleType": "Van"
+},
+{
+  "totalCapacity": 169,
+  "vehicleCount": 6,
+  "vehicleType": "Bus"
+}]
